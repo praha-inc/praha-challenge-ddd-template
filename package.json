@@ -26,7 +26,7 @@
     "drizzle-orm": "0.45.4",
     "hono": "5.0.2",
     "just-memoize": "2.2.0",
-    "postgres": "3.4.11",
+    "postgres": "4.3.0",
     "ulid": "3.0.2",
     "zod": "4.6.7"
   },
